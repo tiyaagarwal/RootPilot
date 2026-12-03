@@ -1,4 +1,4 @@
-import React, { createContext, useMemo, useState } from 'react';
+import React, { useMemo, useState } from 'react';
 import { BrowserRouter } from 'react-router-dom';
 import { ThemeProvider } from '@mui/material/styles';
 import CssBaseline from '@mui/material/CssBaseline';
@@ -6,6 +6,7 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 
 import { getTheme } from './theme/theme';
 import { AuthProvider } from './context/AuthContext';
+import { ColorModeContext } from './context/ColorModeContext';
 import { AppRoutes } from './routes/AppRoutes';
 
 const queryClient = new QueryClient({
@@ -16,8 +17,6 @@ const queryClient = new QueryClient({
     },
   },
 });
-
-export const ColorModeContext = createContext({ toggleColorMode: () => {} });
 
 export function App() {
   const [mode, setMode] = useState<'light' | 'dark'>(() => {

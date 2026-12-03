@@ -18,7 +18,7 @@ import LightModeIcon from '@mui/icons-material/LightMode';
 import DarkModeIcon from '@mui/icons-material/DarkMode';
 import { useAuth } from '../context/AuthContext';
 import { useUiStore } from '../store/uiStore';
-import { ColorModeContext } from '../App';
+import { ColorModeContext } from '../context/ColorModeContext';
 import { CopilotDrawer } from '../components/copilot/CopilotDrawer';
 import { usePlatformQuery } from '../hooks/usePlatformQuery';
 import { dashboardService } from '../services/platformServices';
