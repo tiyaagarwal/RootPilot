@@ -16,7 +16,7 @@ import { useLocation, useNavigate } from 'react-router-dom';
 import { useTheme } from '@mui/material/styles';
 import LightModeIcon from '@mui/icons-material/LightMode';
 import DarkModeIcon from '@mui/icons-material/DarkMode';
-import { useAuth } from '../context/AuthContext';
+import { useAuth } from '../context/useAuth';
 import { useUiStore } from '../store/uiStore';
 import { ColorModeContext } from '../context/ColorModeContext';
 import { CopilotDrawer } from '../components/copilot/CopilotDrawer';

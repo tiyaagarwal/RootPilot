@@ -1,20 +1,5 @@
-import React, { createContext, useContext, useState, useEffect } from 'react';
-
-interface UserSession {
-  username: string;
-  role: string;
-}
-
-interface AuthContextType {
-  token: string | null;
-  user: UserSession | null;
-  isAuthenticated: boolean;
-  isLoading: boolean;
-  login: (token: string, username: string, role: string) => void;
-  logout: () => void;
-}
-
-const AuthContext = createContext<AuthContextType | undefined>(undefined);
+import React, { useState, useEffect } from 'react';
+import { AuthContext, type UserSession } from './AuthContextBase';
 
 export function AuthProvider({ children }: { children: React.ReactNode }) {
   const [token, setToken] = useState<string | null>(localStorage.getItem('token'));
@@ -78,12 +63,4 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       {children}
     </AuthContext.Provider>
   );
-}
-
-export function useAuth() {
-  const context = useContext(AuthContext);
-  if (context === undefined) {
-    throw new Error('useAuth must be used within an AuthProvider');
-  }
-  return context;
 }

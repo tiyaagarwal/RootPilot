@@ -10,7 +10,7 @@ import { usePlatformQuery } from '../hooks/usePlatformQuery';
 import { useDocumentTitle } from '../hooks/useDocumentTitle';
 import { dashboardService } from '../services/platformServices';
 import { API_BASE_URL } from '../api/client';
-import { useAuth } from '../context/AuthContext';
+import { useAuth } from '../context/useAuth';
 
 const INTEGRATIONS = [
   { name: 'PagerDuty', status: 'stub', color: '#06BE49', description: 'Incident alerting & on-call routing' },

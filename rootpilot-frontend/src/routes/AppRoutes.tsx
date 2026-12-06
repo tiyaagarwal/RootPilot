@@ -1,6 +1,6 @@
 import React from 'react';
 import { Routes, Route, Navigate, useLocation } from 'react-router-dom';
-import { useAuth } from '../context/AuthContext';
+import { useAuth } from '../context/useAuth';
 import { EnterpriseShell } from '../layouts/EnterpriseShell';
 import { LoginPage } from '../pages/LoginPage';
 import { CommandCenterPage } from '../pages/CommandCenterPage';
